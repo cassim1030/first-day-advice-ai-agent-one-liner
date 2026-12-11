@@ -1,0 +1,1 @@
+On your first day, write down every assumption you make, because tomorrow's hardest bug is a guess you forgot you made.
